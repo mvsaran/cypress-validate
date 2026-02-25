@@ -61,5 +61,11 @@
   },
   "bugs": {
     "url": "https://github.com/mvsaran/cypress-validate/issues"
+  },
+  "devDependencies": {
+    "cypress": "^15.10.0",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.1.1",
+    "mochawesome-report-generator": "^6.3.2"
   }
 }
