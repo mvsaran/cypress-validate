@@ -1,0 +1,65 @@
+{
+  "name": "cypress-validate",
+  "version": "1.0.1",
+  "description": "A Playwright-style CLI for Cypress — run, open, generate, screenshot, report and more via npx cypress-validate",
+  "main": "lib/index.js",
+  "bin": {
+    "cypress-validate": "bin/cypress-validate.js"
+  },
+  "scripts": {
+    "start": "node bin/cypress-validate.js",
+    "test": "node bin/cypress-validate.js --help"
+  },
+  "keywords": [
+    "cypress",
+    "cli",
+    "playwright",
+    "testing",
+    "e2e",
+    "automation",
+    "validate",
+    "test-runner",
+    "cypress-plugin"
+  ],
+  "author": "cypress-validate contributors",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "enquirer": "^2.4.1",
+    "execa": "^5.1.1",
+    "fs-extra": "^11.2.0",
+    "open": "^8.4.2",
+    "ora": "^5.4.1",
+    "serve": "^14.2.3"
+  },
+  "peerDependencies": {
+    "cypress": ">=10.0.0"
+  },
+  "peerDependenciesMeta": {
+    "cypress": {
+      "optional": true
+    }
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "templates/",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/mvsaran/cypress-validate#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mvsaran/cypress-validate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mvsaran/cypress-validate/issues"
+  }
+}

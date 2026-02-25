@@ -1,0 +1,10 @@
+# Ignore dev/test artifacts from npm publish
+node_modules/
+.cypress-validate/
+cypress/
+.github/
+*.log
+*.tmp
+.env
+.env.*
+coverage/
