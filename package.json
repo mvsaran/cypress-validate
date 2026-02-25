@@ -1,6 +1,6 @@
 {
   "name": "cypress-validate",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A Playwright-style CLI for Cypress — run, open, generate, screenshot, report and more via npx cypress-validate",
   "main": "lib/index.js",
   "bin": {

@@ -4,6 +4,7 @@
 
 [![npm version](https://img.shields.io/npm/v/cypress-validate.svg)](https://www.npmjs.com/package/cypress-validate)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Cypress Support](https://img.shields.io/badge/cypress-%3E%3D10.0.0--15.x-brightgreen.svg)](https://cypress.io)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D14-brightgreen.svg)](https://nodejs.org)
 
 ---
