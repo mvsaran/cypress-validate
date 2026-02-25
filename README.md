@@ -48,7 +48,20 @@ npx cypress-validate show-report
 
 ---
 
-## 📋 Command Reference
+## �️ Troubleshooting
+
+### Peer Dependency Conflicts (`ERESOLVE`)
+If you see an `ERESOLVE could not resolve` error during installation, it is usually because another plugin in your project (like `@4tw/cypress-drag-drop`) has a strict peer dependency on an older version of Cypress (e.g., `< 14`), while you are using a newer version.
+
+To bypass this and install `cypress-validate`, use:
+
+```bash
+npm install --save-dev cypress-validate --legacy-peer-deps
+```
+
+---
+
+## �📋 Command Reference
 
 ### `run` — Run tests headlessly *(like `npx playwright test`)*
 
